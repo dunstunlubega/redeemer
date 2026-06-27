@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Redeemer ❤️</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:linear-gradient(135deg,#ff4d6d,#ff758f,#ffc2d1);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            min-height:100vh;
+            padding:20px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:20px;
+            text-align:center;
+            max-width:420px;
+            box-shadow:0 10px 30px rgba(0,0,0,.25);
+        }
+
+        img{
+            width:100%;
+            border-radius:15px;
+            margin-bottom:20px;
+        }
+  
+        h1{
+            color:#e6005c;
+            font-size:2rem;
+            margin-bottom:10px;
+        }
+
+        p{
+            font-size:18px;
+            color:#444;
+        }
+
+        .heart{
+            font-size:40px;
+            animation:beat 1s infinite;
+            margin-top:15px;
+        }
+
+        @keyframes beat{
+            0%,100%{transform:scale(1);}
+            50%{transform:scale(1.2);}
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+
+    <img src="Screenshot_20260624_021657_Samsung Browser.jpg" alt="Redeemer">
+
+    <h1>I LOVE YOU SO MUCH REDEEMER ❤️</h1>
+
+    <p>
+        You are truly special to me.<br>
+        Every moment with you is a blessing.
+    </p>
+
+    <div class="heart">❤️</div>
+
+</div>
+
+</body>
+</html>
